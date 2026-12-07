@@ -1,6 +1,6 @@
 # Ex.No.  - SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
 
-### DATE: 
+### DATE:07/12/2026
 
 ## AIM: 
 ### To simulate the post processing of 3d printed parts via support Removal, UV Curing & Heat Treatment.
@@ -46,9 +46,15 @@
 ![123_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/2801d001-e6cd-4b6c-9d5f-712067d3bc3c)
 
 ## Output:
+<img width="1896" height="916" alt="Screenshot 2026-12-07 173647" src="https://github.com/user-attachments/assets/441f7bce-212c-4c94-a744-02f80e76f00e" />
+<img width="1909" height="923" alt="Screenshot 2026-12-07 173736" src="https://github.com/user-attachments/assets/b8867b84-12c2-461c-bf8f-b2fab2efd664" />
+<img width="1908" height="906" alt="Screenshot 2026-12-07 173821" src="https://github.com/user-attachments/assets/598a70f6-85d1-4bdd-bf0e-d1f0e9475965" />
 
-### Name:
-### Register Number:
+
+
+
+### Name: Deepika M
+### Register Number: 26018297
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
